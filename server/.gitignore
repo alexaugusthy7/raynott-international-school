@@ -1,0 +1,11 @@
+PORT=5000
+MONGO_URI=mongodb+srv://alexaugusthy97_db_user:MCU9WyaznfVYCcBK@cluster0.1pr18nr.mongodb.net/raynott
+node_modules
+.env
+.env.*
+!.env.example
+
+server/node_modules/
+server/.env
+client/node_modules/
+client/dist/
